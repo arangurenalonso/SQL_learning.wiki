@@ -1,4 +1,4 @@
-# Obtener los utlimos registros de todos los clientes flujos en estado aprobado que la fecha sea menor a la actual ordenado por el id de la persona
+# Obtener el utlimos registros de cada cliente flujo en estado aprobado que la fecha sea menor a la actual ordenado por el id de la persona
 ```
        SELECT 
                 cf.id_cliente_flujo,
