@@ -1,18 +1,7 @@
-# Obtener el utlimos registros de cada cliente flujo en estado aprobado que la fecha sea menor a la actual ordenado por el id de la persona
+# Obtener el último registro de cada cliente flujo en estado aprobado que la fecha sea menor a la actual ordenado por el id de la persona
 ```
        SELECT 
-                cf.id_cliente_flujo,
-		cf.id_cliente_flujo,
-		cf.id_persona,
-		cf.id_flujo_anterior,
-		cf.id_flujo_actual,
-		cf.fecha_ejecucion,
-		cf.id_documento,
-		cf.nota,
-		cf.comentario_desaprobacion,
-		cf.id_estado,
-                cf.monto_soles,
-                cf.monto_dolares
+                cf.*
 	FROM cliente_flujo AS cf
         INNER JOIN
 	  (
