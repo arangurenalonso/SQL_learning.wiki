@@ -1,0 +1,1 @@
+https://www.apuntesdejava.com/2010/02/concatenar-filas-en-una-columna-mysql.html
